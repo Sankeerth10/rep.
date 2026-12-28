@@ -1,0 +1,669 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		123C951C35E04E08458B1801 /* band_rear_delt_row.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = EFE12D1A96BA7B6105BA0B5E /* band_rear_delt_row.mp4 */; };
+		1A037119E6E6C4E68C3D9D01 /* jumping_jack.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 8CCF106C76A42A416D715811 /* jumping_jack.mp4 */; };
+		209A776858D1AA76EA1F01D8 /* lat_pulldown.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 2EBA7EE2A1EB0C9F2D249F90 /* lat_pulldown.mp4 */; };
+		2434E42F2943D8D34F34B4BA /* assisted_pull_up.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 86B7CC33E12F972237885204 /* assisted_pull_up.mp4 */; };
+		2475AC8A6FCCACEC9C31F039 /* reverse_lunge.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = EC84417F5FECDF8105603EFA /* reverse_lunge.mp4 */; };
+		261D2A1A9D4C415950966299 /* goblet_squat.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 2AB0189CD5112B098DD1E6F1 /* goblet_squat.mp4 */; };
+		2A1646CCB3B23AAD29FE7081 /* bodyweight_squat.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 983648CE8F67BA4470993957 /* bodyweight_squat.mp4 */; };
+		37FCE71495F1E80F9B749FDE /* plank.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 78C9456BCCD80541F23CBF06 /* plank.mp4 */; };
+		3A796BB6C9ADB26890C20EB9 /* chest_press.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 4AA67F8043869F90C77A35B4 /* chest_press.mp4 */; };
+		3C2AB9001395154014C496B2 /* band_shoulder_warmup.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = D12BE89B7BF200C61AD7FD32 /* band_shoulder_warmup.mp4 */; };
+		3F362AAF582E6EF26A5A32D9 /* lateral_raise.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 6CB7E9B6E6B6399713F5A913 /* lateral_raise.mp4 */; };
+		453E9E3B10BAFD843F81A130 /* leg_extension.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AF3D69F0C7C8CEF91E8919B5 /* leg_extension.mp4 */; };
+		466036D58BC26077F2AA1F54 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9F1D3D827265C8E7FF95497C /* Assets.xcassets */; };
+		466F4B5B1D2254496CF9D166 /* band_seated_row.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = B458F628D7790C67B5E482F6 /* band_seated_row.mp4 */; };
+		4A261F1AC068A6739421106D /* calf_raise.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = D4EFDA61ECED9E9491B49F72 /* calf_raise.mp4 */; };
+		4B815D7ED76AFE1AB4E8C79C /* dumbbell_incline_press.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 25EE9A0D37CA1D14E093295F /* dumbbell_incline_press.mp4 */; };
+		5233E09680801F40CE557BBE /* RepApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA16B18009036977A2E9CB3A /* RepApp.swift */; };
+		6BA63B59A685C9E3BC0CBDAF /* shoulder_press.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 37391A82026C8A19DB408F68 /* shoulder_press.mp4 */; };
+		72BC4A2B8608F8381E29C498 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6057370F174C99AA610048D8 /* LibraryView.swift */; };
+		767F11F908DB99367E80262E /* leg_press.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = B726A3721046CBEF9C6246FB /* leg_press.mp4 */; };
+		7A11C242476572E883F064D2 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D58C4DCE3A1A15DD0DB6E73 /* Theme.swift */; };
+		8060A3D940DA1A23F8075EB1 /* dumbbell_curl.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = DE2FCFD42972A42FAD0C8C67 /* dumbbell_curl.mp4 */; };
+		8242DF047547E791CC3368A3 /* glute_bridge.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = DA69D508146877E046EF3647 /* glute_bridge.mp4 */; };
+		8743C6230C63ADB4EE78118B /* quad_stretch.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 7616A6443268F64279E8BF95 /* quad_stretch.mp4 */; };
+		8F445BCA9E6828F32C8E674E /* band_overhead_triceps.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = D0BA45D19397EEB20DAB1623 /* band_overhead_triceps.mp4 */; };
+		9A1C810C7A623A202675BB59 /* calf_stretch.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = D045813F0E1BCF11763BF668 /* calf_stretch.mp4 */; };
+		9B3D107466FE11CA94E1CDCF /* lat_stretch.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3974EC65E1B6DAE3B9D768AE /* lat_stretch.mp4 */; };
+		A202531082F84F0899896886 /* side_plank.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = E98DD04BBB085D2349F4D361 /* side_plank.mp4 */; };
+		A55A0A2284C5F3B2897151A8 /* ExerciseLoopPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6BD37F462E832EEB9FA67A3 /* ExerciseLoopPlayer.swift */; };
+		A6A9269BC59C62AE48DBC145 /* band_triceps_pushdown.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 2300EDEF1022A3594300ED7C /* band_triceps_pushdown.mp4 */; };
+		B3FDB73D79B09CB86629D9C0 /* dumbbell_row.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = F0C6A4EB9FD48AF6FC7CEFB8 /* dumbbell_row.mp4 */; };
+		B4C29B60C740685197E16D59 /* LoggedSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB071D5383546176A3410E80 /* LoggedSet.swift */; };
+		B584432A2FC620DB2D367CBA /* WorkoutEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29338E898DA04CEDD5206D53 /* WorkoutEngine.swift */; };
+		B5F5E05AC2044204E8DC5A80 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE60735F815397835A406BD7 /* TodayView.swift */; };
+		B6332516C97F072824708A6D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED055ADA0873752DAA5A5599 /* RootView.swift */; };
+		BB9B976DD15D00CC4CD0966E /* incline_push_up.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 38DE6E58FCE9114AFED04100 /* incline_push_up.mp4 */; };
+		C01CBD2E77AA69C62C3AB115 /* leg_curl.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 8CD05F81948808B4ABE39125 /* leg_curl.mp4 */; };
+		C4EE8095945E642962CF8CB2 /* WorkoutPlanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F920C56AC2F4389EB7AF9ACD /* WorkoutPlanTests.swift */; };
+		C5A3181EEBAF8B16E183FC8A /* band_calf_raise.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 686ED7303B6DF4DB0F442988 /* band_calf_raise.mp4 */; };
+		C6FF9A358C7B02FBC5CE70CB /* exercise-video-import-report.json in Resources */ = {isa = PBXBuildFile; fileRef = 0940494506992A72764AF837 /* exercise-video-import-report.json */; };
+		C7D9EBCAC0D632FBE9578213 /* hip_circles.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = F100935181BA6AE04B73153F /* hip_circles.mp4 */; };
+		C93D4C80F9E5C1292B03873C /* squat_pulse.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 9B858915EE9A1503755B5BEB /* squat_pulse.mp4 */; };
+		D68560B44FFD622ACFFB4995 /* push_up.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 77861362BF5D1BCE5100F129 /* push_up.mp4 */; };
+		D7F1F39D940D45B2B3D11E85 /* WorkoutSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68D610AD8099A805E4C90E0D /* WorkoutSession.swift */; };
+		D9A0AE14EA953522C0D268F0 /* hamstring_stretch.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 7334D0EFFF091B65B7223926 /* hamstring_stretch.mp4 */; };
+		E0E738FA222B3A2C38DC3872 /* cable_triceps_pushdown.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3EB3681BD14F9DD44D38BDF6 /* cable_triceps_pushdown.mp4 */; };
+		E391E9A624DCC7B467CEFF76 /* PlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E4131A49AB16E95862FF4F /* PlanView.swift */; };
+		E61F3E21446FFA5B3ADFF573 /* glute_bridge_march.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 1A88CA3D0AD0A03F26151C74 /* glute_bridge_march.mp4 */; };
+		E6B94A0EC0F055D8F9E85DE3 /* band_leg_curl.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = C6D42BDFBB2DB539D640CF8F /* band_leg_curl.mp4 */; };
+		E80618086464085AF1ACA360 /* band_pulldown.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 672B56D4F8CA830E0EA71C6F /* band_pulldown.mp4 */; };
+		E86FF6EA6FA6677A260F1AE4 /* LICENSE-free-exercise-db-with-videos.txt in Resources */ = {isa = PBXBuildFile; fileRef = 5274BFE9BAFA88E3DFDDD4EC /* LICENSE-free-exercise-db-with-videos.txt */; };
+		ED3EC1D051F77941FC42BCF7 /* GymModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9D81903613878946441EB68 /* GymModeView.swift */; };
+		F334F38F929B87C26F17A449 /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5903E6E7794536043C0095F /* Exercise.swift */; };
+		F7826AB033D15E84EC38CD39 /* dynamic_chest_stretch.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 40804246CA242BE3FF2362A9 /* dynamic_chest_stretch.mp4 */; };
+		F79420A12CF2FA545C941D37 /* WorkoutPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = D435AC4AD69CF7AAF9DB17F5 /* WorkoutPlan.swift */; };
+		FDCF80031A699320FE99C638 /* seated_row.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A3A54811EF897C892F62429 /* seated_row.mp4 */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		26894356903DFCBB7B085497 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C7CB18C05BE3BCAA5FE969E4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F0B38A844BEEB019BF66477B;
+			remoteInfo = Rep;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0940494506992A72764AF837 /* exercise-video-import-report.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "exercise-video-import-report.json"; sourceTree = "<group>"; };
+		1A88CA3D0AD0A03F26151C74 /* glute_bridge_march.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = glute_bridge_march.mp4; sourceTree = "<group>"; };
+		2300EDEF1022A3594300ED7C /* band_triceps_pushdown.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = band_triceps_pushdown.mp4; sourceTree = "<group>"; };
+		25EE9A0D37CA1D14E093295F /* dumbbell_incline_press.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = dumbbell_incline_press.mp4; sourceTree = "<group>"; };
+		29338E898DA04CEDD5206D53 /* WorkoutEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutEngine.swift; sourceTree = "<group>"; };
+		2AB0189CD5112B098DD1E6F1 /* goblet_squat.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = goblet_squat.mp4; sourceTree = "<group>"; };
+		2EBA7EE2A1EB0C9F2D249F90 /* lat_pulldown.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = lat_pulldown.mp4; sourceTree = "<group>"; };
+		37391A82026C8A19DB408F68 /* shoulder_press.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = shoulder_press.mp4; sourceTree = "<group>"; };
+		38DE6E58FCE9114AFED04100 /* incline_push_up.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = incline_push_up.mp4; sourceTree = "<group>"; };
+		3974EC65E1B6DAE3B9D768AE /* lat_stretch.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = lat_stretch.mp4; sourceTree = "<group>"; };
+		3A3A54811EF897C892F62429 /* seated_row.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = seated_row.mp4; sourceTree = "<group>"; };
+		3EB3681BD14F9DD44D38BDF6 /* cable_triceps_pushdown.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = cable_triceps_pushdown.mp4; sourceTree = "<group>"; };
+		40804246CA242BE3FF2362A9 /* dynamic_chest_stretch.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = dynamic_chest_stretch.mp4; sourceTree = "<group>"; };
+		4AA67F8043869F90C77A35B4 /* chest_press.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = chest_press.mp4; sourceTree = "<group>"; };
+		5212A01B77FD0E236002509C /* RepTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RepTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5274BFE9BAFA88E3DFDDD4EC /* LICENSE-free-exercise-db-with-videos.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "LICENSE-free-exercise-db-with-videos.txt"; sourceTree = "<group>"; };
+		53E4131A49AB16E95862FF4F /* PlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanView.swift; sourceTree = "<group>"; };
+		5D58C4DCE3A1A15DD0DB6E73 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		6057370F174C99AA610048D8 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		672B56D4F8CA830E0EA71C6F /* band_pulldown.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = band_pulldown.mp4; sourceTree = "<group>"; };
+		686ED7303B6DF4DB0F442988 /* band_calf_raise.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = band_calf_raise.mp4; sourceTree = "<group>"; };
+		68D610AD8099A805E4C90E0D /* WorkoutSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSession.swift; sourceTree = "<group>"; };
+		6CB7E9B6E6B6399713F5A913 /* lateral_raise.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = lateral_raise.mp4; sourceTree = "<group>"; };
+		7334D0EFFF091B65B7223926 /* hamstring_stretch.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = hamstring_stretch.mp4; sourceTree = "<group>"; };
+		7616A6443268F64279E8BF95 /* quad_stretch.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = quad_stretch.mp4; sourceTree = "<group>"; };
+		77861362BF5D1BCE5100F129 /* push_up.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = push_up.mp4; sourceTree = "<group>"; };
+		78C9456BCCD80541F23CBF06 /* plank.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = plank.mp4; sourceTree = "<group>"; };
+		86B7CC33E12F972237885204 /* assisted_pull_up.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = assisted_pull_up.mp4; sourceTree = "<group>"; };
+		8CCF106C76A42A416D715811 /* jumping_jack.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = jumping_jack.mp4; sourceTree = "<group>"; };
+		8CD05F81948808B4ABE39125 /* leg_curl.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = leg_curl.mp4; sourceTree = "<group>"; };
+		983648CE8F67BA4470993957 /* bodyweight_squat.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = bodyweight_squat.mp4; sourceTree = "<group>"; };
+		9B858915EE9A1503755B5BEB /* squat_pulse.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = squat_pulse.mp4; sourceTree = "<group>"; };
+		9F1D3D827265C8E7FF95497C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AF3D69F0C7C8CEF91E8919B5 /* leg_extension.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = leg_extension.mp4; sourceTree = "<group>"; };
+		B458F628D7790C67B5E482F6 /* band_seated_row.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = band_seated_row.mp4; sourceTree = "<group>"; };
+		B726A3721046CBEF9C6246FB /* leg_press.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = leg_press.mp4; sourceTree = "<group>"; };
+		BA16B18009036977A2E9CB3A /* RepApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepApp.swift; sourceTree = "<group>"; };
+		BB071D5383546176A3410E80 /* LoggedSet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggedSet.swift; sourceTree = "<group>"; };
+		C6D42BDFBB2DB539D640CF8F /* band_leg_curl.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = band_leg_curl.mp4; sourceTree = "<group>"; };
+		D045813F0E1BCF11763BF668 /* calf_stretch.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = calf_stretch.mp4; sourceTree = "<group>"; };
+		D0BA45D19397EEB20DAB1623 /* band_overhead_triceps.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = band_overhead_triceps.mp4; sourceTree = "<group>"; };
+		D12BE89B7BF200C61AD7FD32 /* band_shoulder_warmup.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = band_shoulder_warmup.mp4; sourceTree = "<group>"; };
+		D435AC4AD69CF7AAF9DB17F5 /* WorkoutPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPlan.swift; sourceTree = "<group>"; };
+		D4EFDA61ECED9E9491B49F72 /* calf_raise.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = calf_raise.mp4; sourceTree = "<group>"; };
+		D9D81903613878946441EB68 /* GymModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymModeView.swift; sourceTree = "<group>"; };
+		DA69D508146877E046EF3647 /* glute_bridge.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = glute_bridge.mp4; sourceTree = "<group>"; };
+		DE2FCFD42972A42FAD0C8C67 /* dumbbell_curl.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = dumbbell_curl.mp4; sourceTree = "<group>"; };
+		E5903E6E7794536043C0095F /* Exercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exercise.swift; sourceTree = "<group>"; };
+		E6BD37F462E832EEB9FA67A3 /* ExerciseLoopPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseLoopPlayer.swift; sourceTree = "<group>"; };
+		E98DD04BBB085D2349F4D361 /* side_plank.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = side_plank.mp4; sourceTree = "<group>"; };
+		EB70E10A1CFCFD6467A57820 /* Rep.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Rep.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EC84417F5FECDF8105603EFA /* reverse_lunge.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = reverse_lunge.mp4; sourceTree = "<group>"; };
+		ED055ADA0873752DAA5A5599 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		EFE12D1A96BA7B6105BA0B5E /* band_rear_delt_row.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = band_rear_delt_row.mp4; sourceTree = "<group>"; };
+		F0C6A4EB9FD48AF6FC7CEFB8 /* dumbbell_row.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = dumbbell_row.mp4; sourceTree = "<group>"; };
+		F100935181BA6AE04B73153F /* hip_circles.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = hip_circles.mp4; sourceTree = "<group>"; };
+		F920C56AC2F4389EB7AF9ACD /* WorkoutPlanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPlanTests.swift; sourceTree = "<group>"; };
+		FE60735F815397835A406BD7 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		38D85A84A9C651ADCD88F72B /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				5D58C4DCE3A1A15DD0DB6E73 /* Theme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		42341621044A3D0D18695D56 /* RepTests */ = {
+			isa = PBXGroup;
+			children = (
+				F920C56AC2F4389EB7AF9ACD /* WorkoutPlanTests.swift */,
+			);
+			path = RepTests;
+			sourceTree = "<group>";
+		};
+		4DC3D3EDADE6592EFC374C53 = {
+			isa = PBXGroup;
+			children = (
+				501C031A69A227DC21D2E9F1 /* Rep */,
+				42341621044A3D0D18695D56 /* RepTests */,
+				8373C83CDE4E66825274207C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		501C031A69A227DC21D2E9F1 /* Rep */ = {
+			isa = PBXGroup;
+			children = (
+				9F1D3D827265C8E7FF95497C /* Assets.xcassets */,
+				BA16B18009036977A2E9CB3A /* RepApp.swift */,
+				38D85A84A9C651ADCD88F72B /* Design */,
+				AA9B4056CC468574E01F716D /* Media */,
+				6F27704C7FE0186F7DACBC4A /* Models */,
+				ADCC6A88561A3D51FCC0F501 /* Views */,
+			);
+			path = Rep;
+			sourceTree = "<group>";
+		};
+		6F27704C7FE0186F7DACBC4A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E5903E6E7794536043C0095F /* Exercise.swift */,
+				BB071D5383546176A3410E80 /* LoggedSet.swift */,
+				29338E898DA04CEDD5206D53 /* WorkoutEngine.swift */,
+				D435AC4AD69CF7AAF9DB17F5 /* WorkoutPlan.swift */,
+				68D610AD8099A805E4C90E0D /* WorkoutSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8373C83CDE4E66825274207C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EB70E10A1CFCFD6467A57820 /* Rep.app */,
+				5212A01B77FD0E236002509C /* RepTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA9B4056CC468574E01F716D /* Media */ = {
+			isa = PBXGroup;
+			children = (
+				86B7CC33E12F972237885204 /* assisted_pull_up.mp4 */,
+				686ED7303B6DF4DB0F442988 /* band_calf_raise.mp4 */,
+				C6D42BDFBB2DB539D640CF8F /* band_leg_curl.mp4 */,
+				D0BA45D19397EEB20DAB1623 /* band_overhead_triceps.mp4 */,
+				672B56D4F8CA830E0EA71C6F /* band_pulldown.mp4 */,
+				EFE12D1A96BA7B6105BA0B5E /* band_rear_delt_row.mp4 */,
+				B458F628D7790C67B5E482F6 /* band_seated_row.mp4 */,
+				D12BE89B7BF200C61AD7FD32 /* band_shoulder_warmup.mp4 */,
+				2300EDEF1022A3594300ED7C /* band_triceps_pushdown.mp4 */,
+				983648CE8F67BA4470993957 /* bodyweight_squat.mp4 */,
+				3EB3681BD14F9DD44D38BDF6 /* cable_triceps_pushdown.mp4 */,
+				D4EFDA61ECED9E9491B49F72 /* calf_raise.mp4 */,
+				D045813F0E1BCF11763BF668 /* calf_stretch.mp4 */,
+				4AA67F8043869F90C77A35B4 /* chest_press.mp4 */,
+				DE2FCFD42972A42FAD0C8C67 /* dumbbell_curl.mp4 */,
+				25EE9A0D37CA1D14E093295F /* dumbbell_incline_press.mp4 */,
+				F0C6A4EB9FD48AF6FC7CEFB8 /* dumbbell_row.mp4 */,
+				40804246CA242BE3FF2362A9 /* dynamic_chest_stretch.mp4 */,
+				0940494506992A72764AF837 /* exercise-video-import-report.json */,
+				E6BD37F462E832EEB9FA67A3 /* ExerciseLoopPlayer.swift */,
+				1A88CA3D0AD0A03F26151C74 /* glute_bridge_march.mp4 */,
+				DA69D508146877E046EF3647 /* glute_bridge.mp4 */,
+				2AB0189CD5112B098DD1E6F1 /* goblet_squat.mp4 */,
+				7334D0EFFF091B65B7223926 /* hamstring_stretch.mp4 */,
+				F100935181BA6AE04B73153F /* hip_circles.mp4 */,
+				38DE6E58FCE9114AFED04100 /* incline_push_up.mp4 */,
+				8CCF106C76A42A416D715811 /* jumping_jack.mp4 */,
+				2EBA7EE2A1EB0C9F2D249F90 /* lat_pulldown.mp4 */,
+				3974EC65E1B6DAE3B9D768AE /* lat_stretch.mp4 */,
+				6CB7E9B6E6B6399713F5A913 /* lateral_raise.mp4 */,
+				8CD05F81948808B4ABE39125 /* leg_curl.mp4 */,
+				AF3D69F0C7C8CEF91E8919B5 /* leg_extension.mp4 */,
+				B726A3721046CBEF9C6246FB /* leg_press.mp4 */,
+				5274BFE9BAFA88E3DFDDD4EC /* LICENSE-free-exercise-db-with-videos.txt */,
+				78C9456BCCD80541F23CBF06 /* plank.mp4 */,
+				77861362BF5D1BCE5100F129 /* push_up.mp4 */,
+				7616A6443268F64279E8BF95 /* quad_stretch.mp4 */,
+				EC84417F5FECDF8105603EFA /* reverse_lunge.mp4 */,
+				3A3A54811EF897C892F62429 /* seated_row.mp4 */,
+				37391A82026C8A19DB408F68 /* shoulder_press.mp4 */,
+				E98DD04BBB085D2349F4D361 /* side_plank.mp4 */,
+				9B858915EE9A1503755B5BEB /* squat_pulse.mp4 */,
+			);
+			path = Media;
+			sourceTree = "<group>";
+		};
+		ADCC6A88561A3D51FCC0F501 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D9D81903613878946441EB68 /* GymModeView.swift */,
+				6057370F174C99AA610048D8 /* LibraryView.swift */,
+				53E4131A49AB16E95862FF4F /* PlanView.swift */,
+				ED055ADA0873752DAA5A5599 /* RootView.swift */,
+				FE60735F815397835A406BD7 /* TodayView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E9C45D58C35E1FFAF79AD090 /* RepTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96C36D7E2A0EC63BB02E7BF6 /* Build configuration list for PBXNativeTarget "RepTests" */;
+			buildPhases = (
+				E587FC5D12F221ED48643B34 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				347D9D9F77AC57769EA3EB05 /* PBXTargetDependency */,
+			);
+			name = RepTests;
+			packageProductDependencies = (
+			);
+			productName = RepTests;
+			productReference = 5212A01B77FD0E236002509C /* RepTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F0B38A844BEEB019BF66477B /* Rep */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AB3E9A1E1DFD3F6E8FEF6125 /* Build configuration list for PBXNativeTarget "Rep" */;
+			buildPhases = (
+				E84EAFB00E6FBC61D851EB5A /* Sources */,
+				0E3B758641587BA39B7DBF82 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Rep;
+			packageProductDependencies = (
+			);
+			productName = Rep;
+			productReference = EB70E10A1CFCFD6467A57820 /* Rep.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C7CB18C05BE3BCAA5FE969E4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					E9C45D58C35E1FFAF79AD090 = {
+						DevelopmentTeam = 92NM4MPUU9;
+						ProvisioningStyle = Automatic;
+					};
+					F0B38A844BEEB019BF66477B = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D64A44D3F94CAD5C5E3AFBD5 /* Build configuration list for PBXProject "Rep" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4DC3D3EDADE6592EFC374C53;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8373C83CDE4E66825274207C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F0B38A844BEEB019BF66477B /* Rep */,
+				E9C45D58C35E1FFAF79AD090 /* RepTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0E3B758641587BA39B7DBF82 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				466036D58BC26077F2AA1F54 /* Assets.xcassets in Resources */,
+				E86FF6EA6FA6677A260F1AE4 /* LICENSE-free-exercise-db-with-videos.txt in Resources */,
+				2434E42F2943D8D34F34B4BA /* assisted_pull_up.mp4 in Resources */,
+				C5A3181EEBAF8B16E183FC8A /* band_calf_raise.mp4 in Resources */,
+				E6B94A0EC0F055D8F9E85DE3 /* band_leg_curl.mp4 in Resources */,
+				8F445BCA9E6828F32C8E674E /* band_overhead_triceps.mp4 in Resources */,
+				E80618086464085AF1ACA360 /* band_pulldown.mp4 in Resources */,
+				123C951C35E04E08458B1801 /* band_rear_delt_row.mp4 in Resources */,
+				466F4B5B1D2254496CF9D166 /* band_seated_row.mp4 in Resources */,
+				3C2AB9001395154014C496B2 /* band_shoulder_warmup.mp4 in Resources */,
+				A6A9269BC59C62AE48DBC145 /* band_triceps_pushdown.mp4 in Resources */,
+				2A1646CCB3B23AAD29FE7081 /* bodyweight_squat.mp4 in Resources */,
+				E0E738FA222B3A2C38DC3872 /* cable_triceps_pushdown.mp4 in Resources */,
+				4A261F1AC068A6739421106D /* calf_raise.mp4 in Resources */,
+				9A1C810C7A623A202675BB59 /* calf_stretch.mp4 in Resources */,
+				3A796BB6C9ADB26890C20EB9 /* chest_press.mp4 in Resources */,
+				8060A3D940DA1A23F8075EB1 /* dumbbell_curl.mp4 in Resources */,
+				4B815D7ED76AFE1AB4E8C79C /* dumbbell_incline_press.mp4 in Resources */,
+				B3FDB73D79B09CB86629D9C0 /* dumbbell_row.mp4 in Resources */,
+				F7826AB033D15E84EC38CD39 /* dynamic_chest_stretch.mp4 in Resources */,
+				C6FF9A358C7B02FBC5CE70CB /* exercise-video-import-report.json in Resources */,
+				8242DF047547E791CC3368A3 /* glute_bridge.mp4 in Resources */,
+				E61F3E21446FFA5B3ADFF573 /* glute_bridge_march.mp4 in Resources */,
+				261D2A1A9D4C415950966299 /* goblet_squat.mp4 in Resources */,
+				D9A0AE14EA953522C0D268F0 /* hamstring_stretch.mp4 in Resources */,
+				C7D9EBCAC0D632FBE9578213 /* hip_circles.mp4 in Resources */,
+				BB9B976DD15D00CC4CD0966E /* incline_push_up.mp4 in Resources */,
+				1A037119E6E6C4E68C3D9D01 /* jumping_jack.mp4 in Resources */,
+				209A776858D1AA76EA1F01D8 /* lat_pulldown.mp4 in Resources */,
+				9B3D107466FE11CA94E1CDCF /* lat_stretch.mp4 in Resources */,
+				3F362AAF582E6EF26A5A32D9 /* lateral_raise.mp4 in Resources */,
+				C01CBD2E77AA69C62C3AB115 /* leg_curl.mp4 in Resources */,
+				453E9E3B10BAFD843F81A130 /* leg_extension.mp4 in Resources */,
+				767F11F908DB99367E80262E /* leg_press.mp4 in Resources */,
+				37FCE71495F1E80F9B749FDE /* plank.mp4 in Resources */,
+				D68560B44FFD622ACFFB4995 /* push_up.mp4 in Resources */,
+				8743C6230C63ADB4EE78118B /* quad_stretch.mp4 in Resources */,
+				2475AC8A6FCCACEC9C31F039 /* reverse_lunge.mp4 in Resources */,
+				FDCF80031A699320FE99C638 /* seated_row.mp4 in Resources */,
+				6BA63B59A685C9E3BC0CBDAF /* shoulder_press.mp4 in Resources */,
+				A202531082F84F0899896886 /* side_plank.mp4 in Resources */,
+				C93D4C80F9E5C1292B03873C /* squat_pulse.mp4 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E587FC5D12F221ED48643B34 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4EE8095945E642962CF8CB2 /* WorkoutPlanTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E84EAFB00E6FBC61D851EB5A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F334F38F929B87C26F17A449 /* Exercise.swift in Sources */,
+				A55A0A2284C5F3B2897151A8 /* ExerciseLoopPlayer.swift in Sources */,
+				ED3EC1D051F77941FC42BCF7 /* GymModeView.swift in Sources */,
+				72BC4A2B8608F8381E29C498 /* LibraryView.swift in Sources */,
+				B4C29B60C740685197E16D59 /* LoggedSet.swift in Sources */,
+				E391E9A624DCC7B467CEFF76 /* PlanView.swift in Sources */,
+				5233E09680801F40CE557BBE /* RepApp.swift in Sources */,
+				B6332516C97F072824708A6D /* RootView.swift in Sources */,
+				7A11C242476572E883F064D2 /* Theme.swift in Sources */,
+				B5F5E05AC2044204E8DC5A80 /* TodayView.swift in Sources */,
+				B584432A2FC620DB2D367CBA /* WorkoutEngine.swift in Sources */,
+				F79420A12CF2FA545C941D37 /* WorkoutPlan.swift in Sources */,
+				D7F1F39D940D45B2B3D11E85 /* WorkoutSession.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		347D9D9F77AC57769EA3EB05 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F0B38A844BEEB019BF66477B /* Rep */;
+			targetProxy = 26894356903DFCBB7B085497 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D1ADB79A622B032A7C9E115 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 92NM4MPUU9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = rep.;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		72A4E40EDBB4F069C6F0507E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = H694ZH22NU;
+				INFOPLIST_KEY_CFBundleDisplayName = rep.;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.skoduri.rep;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9D379D31F739C313A641C499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RepTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Rep.app/Rep";
+			};
+			name = Release;
+		};
+		A699620F8BCA45C603852B3E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RepTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Rep.app/Rep";
+			};
+			name = Debug;
+		};
+		C7E1BC5671D69AD135E78D78 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = H694ZH22NU;
+				INFOPLIST_KEY_CFBundleDisplayName = rep.;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.skoduri.rep;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E75B6286B11057FF6C2B0158 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 92NM4MPUU9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = rep.;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		96C36D7E2A0EC63BB02E7BF6 /* Build configuration list for PBXNativeTarget "RepTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A699620F8BCA45C603852B3E /* Debug */,
+				9D379D31F739C313A641C499 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AB3E9A1E1DFD3F6E8FEF6125 /* Build configuration list for PBXNativeTarget "Rep" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C7E1BC5671D69AD135E78D78 /* Debug */,
+				72A4E40EDBB4F069C6F0507E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D64A44D3F94CAD5C5E3AFBD5 /* Build configuration list for PBXProject "Rep" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D1ADB79A622B032A7C9E115 /* Debug */,
+				E75B6286B11057FF6C2B0158 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C7CB18C05BE3BCAA5FE969E4 /* Project object */;
+}

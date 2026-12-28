@@ -1,0 +1,289 @@
+{
+  "sourceRepo": "https://github.com/buzops9/exercisedb",
+  "sourceCommit": "399a8af3bedd4f5959381ce4dedc28366db387d4",
+  "imported": [
+    {
+      "appId": "leg_press",
+      "sourceId": "2611",
+      "sourceName": "Lever Horizontal Leg Press",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/lever-horizontal-leg-press.mp4",
+      "bytes": 830450
+    },
+    {
+      "appId": "leg_extension",
+      "sourceId": "0585",
+      "sourceName": "Lever Leg Extension",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/lever-leg-extension.mp4",
+      "bytes": 1123427
+    },
+    {
+      "appId": "leg_curl",
+      "sourceId": "0599",
+      "sourceName": "Lever Seated Leg Curl",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/lever-seated-leg-curl.mp4",
+      "bytes": 1207672
+    },
+    {
+      "appId": "chest_press",
+      "sourceId": "1299",
+      "sourceName": "Lever Incline Hammer Chest Press",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/lever-incline-hammer-chest-press.mp4",
+      "bytes": 1135223
+    },
+    {
+      "appId": "shoulder_press",
+      "sourceId": "0289",
+      "sourceName": "Seated Dumbbell Shoulder Press",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-bench-seated-press.mp4",
+      "bytes": 304048
+    },
+    {
+      "appId": "lateral_raise",
+      "sourceId": "0334",
+      "sourceName": "Dumbbell Lateral Raise",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-lateral-raise.mp4",
+      "bytes": 324030
+    },
+    {
+      "appId": "seated_row",
+      "sourceId": "0208",
+      "sourceName": "Seated Cable Row (V-Grip)",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/cable-straight-back-seated-row-v-grip.mp4",
+      "bytes": 277347
+    },
+    {
+      "appId": "lat_pulldown",
+      "sourceId": "drv-cable-bar-lateral-pulldown-wide-shoulder-grip",
+      "sourceName": "Wide Grip Cable Lat Pulldown",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/cable-bar-lateral-pulldown-wide-shoulder-grip.mp4",
+      "bytes": 388474
+    },
+    {
+      "appId": "assisted_pull_up",
+      "sourceId": "0970",
+      "sourceName": "Band Assisted Pull-up",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/band-assisted-pull-up.mp4",
+      "bytes": 591103
+    },
+    {
+      "appId": "goblet_squat",
+      "sourceId": "1760",
+      "sourceName": "Dumbbell Goblet Squat",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-goblet-squat.mp4",
+      "bytes": 742562
+    },
+    {
+      "appId": "plank",
+      "sourceId": "0464",
+      "sourceName": "Front Plank",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/female/front-plank-female.mp4",
+      "bytes": 5377462
+    },
+    {
+      "appId": "push_up",
+      "sourceId": "drv-push-ups",
+      "sourceName": "Push-Up",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/push-ups.mp4",
+      "bytes": 698022
+    },
+    {
+      "appId": "incline_push_up",
+      "sourceId": "0493",
+      "sourceName": "Incline Push-Up",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/incline-push-ups.mp4",
+      "bytes": 625406
+    },
+    {
+      "appId": "bodyweight_squat",
+      "sourceId": "drv-squat",
+      "sourceName": "Squat",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/squat.mp4",
+      "bytes": 1007268
+    },
+    {
+      "appId": "reverse_lunge",
+      "sourceId": "0336",
+      "sourceName": "Dumbbell Lunge",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-lunge.mp4",
+      "bytes": 1068246
+    },
+    {
+      "appId": "glute_bridge",
+      "sourceId": "drv-hip-raise-bridge",
+      "sourceName": "Glute Bridge",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/female/hip-raise-bridge.mp4",
+      "bytes": 8246391
+    },
+    {
+      "appId": "glute_bridge_march",
+      "sourceId": "drv-hip-raise-bridge",
+      "sourceName": "Glute Bridge",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/female/hip-raise-bridge.mp4",
+      "bytes": 8246391
+    },
+    {
+      "appId": "calf_raise",
+      "sourceId": "0417",
+      "sourceName": "Dumbbell Standing Calf Raise",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-standing-calf-raise.mp4",
+      "bytes": 277206
+    },
+    {
+      "appId": "squat_pulse",
+      "sourceId": "drv-squat",
+      "sourceName": "Squat",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/squat.mp4",
+      "bytes": 1007268
+    },
+    {
+      "appId": "side_plank",
+      "sourceId": "0705",
+      "sourceName": "Side Plank",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/side-bridge-side-plank.mp4",
+      "bytes": 409003
+    },
+    {
+      "appId": "band_seated_row",
+      "sourceId": "0990",
+      "sourceName": "Band Seated Row",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/band-seated-row.mp4",
+      "bytes": 610140
+    },
+    {
+      "appId": "band_rear_delt_row",
+      "sourceId": "1022",
+      "sourceName": "Band Standing Rear Delt Row",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/band-standing-rear-delt-row.mp4",
+      "bytes": 271696
+    },
+    {
+      "appId": "band_overhead_triceps",
+      "sourceId": "new-band-overhead-triceps-extension",
+      "sourceName": "Band Overhead Triceps Extension",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/band-overhead-triceps-extension.mp4",
+      "bytes": 353157
+    },
+    {
+      "appId": "band_calf_raise",
+      "sourceId": "0999",
+      "sourceName": "Band Standing Calf Raise",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/band-standing-calf-raise.mp4",
+      "bytes": 686937
+    },
+    {
+      "appId": "band_leg_curl",
+      "sourceId": "0976",
+      "sourceName": "Band Prone Leg Curl",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/band-leg-curl.mp4",
+      "bytes": 622181
+    },
+    {
+      "appId": "band_shoulder_warmup",
+      "sourceId": "drv-stretching-band-warm-up-shoulder-stretch",
+      "sourceName": "Band Shoulder Warm-Up Stretch",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-band-warm-up-shoulder-stretch.mp4",
+      "bytes": 358291
+    },
+    {
+      "appId": "band_pulldown",
+      "sourceId": "0983",
+      "sourceName": "Band Kneeling One Arm Pulldown",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/band-kneeling-one-arm-pulldown.mp4",
+      "bytes": 295677
+    },
+    {
+      "appId": "band_triceps_pushdown",
+      "sourceId": "new-band-triceps-pushdown",
+      "sourceName": "Band Triceps Pushdown",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/band-triceps-pushdown.mp4",
+      "bytes": 324648
+    },
+    {
+      "appId": "dumbbell_incline_press",
+      "sourceId": "0314",
+      "sourceName": "Dumbbell Incline Bench Press",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-incline-bench-press.mp4",
+      "bytes": 326492
+    },
+    {
+      "appId": "dumbbell_row",
+      "sourceId": "0293",
+      "sourceName": "Dumbbell Bent-Over Row",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-bent-over-row.mp4",
+      "bytes": 351355
+    },
+    {
+      "appId": "dumbbell_curl",
+      "sourceId": "0294",
+      "sourceName": "Dumbbell Biceps Curl",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/dumbbell-biceps-curl.mp4",
+      "bytes": 304602
+    },
+    {
+      "appId": "cable_triceps_pushdown",
+      "sourceId": "1723",
+      "sourceName": "Cable Triceps Pushdown",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/cable-triceps-pushdown.mp4",
+      "bytes": 818153
+    },
+    {
+      "appId": "jumping_jack",
+      "sourceId": "new-low-impact-jumping-jack",
+      "sourceName": "Jumping Jack",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/jumping-jack.mp4",
+      "bytes": 600714
+    },
+    {
+      "appId": "hip_circles",
+      "sourceId": "0257",
+      "sourceName": "Hip Circles Stretch",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-hip-circles-stretch.mp4",
+      "bytes": 482756
+    },
+    {
+      "appId": "dynamic_chest_stretch",
+      "sourceId": "1167",
+      "sourceName": "Dynamic Chest Stretch",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-dynamic-chest-stretch.mp4",
+      "bytes": 309458
+    },
+    {
+      "appId": "quad_stretch",
+      "sourceId": "drv-stretching-quadriceps-stretch",
+      "sourceName": "Standing Quadriceps Stretch",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-quadriceps-stretch.mp4",
+      "bytes": 284039
+    },
+    {
+      "appId": "hamstring_stretch",
+      "sourceId": "1511",
+      "sourceName": "Standing Hamstring Stretch",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-hamstring-stretch.mp4",
+      "bytes": 547124
+    },
+    {
+      "appId": "calf_stretch",
+      "sourceId": "drv-stretching-standing-bench-calf-stretch",
+      "sourceName": "Standing Bench Calf Stretch",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-standing-bench-calf-stretch.mp4",
+      "bytes": 619862
+    },
+    {
+      "appId": "lat_stretch",
+      "sourceId": "1346",
+      "sourceName": "Kneeling Lat Stretch",
+      "sourceUrl": "https://pub-585d42eb1aa64a67aedf483ec328d3fe.r2.dev/exercise-videos/male/stretching-kneeling-lat-stretch.mp4",
+      "bytes": 666013
+    }
+  ],
+  "skipped": [
+    "face_pull",
+    "pike_push_up",
+    "split_squat",
+    "mountain_climber",
+    "superman_hold",
+    "hollow_hold",
+    "dead_bug",
+    "bird_dog"
+  ]
+}
