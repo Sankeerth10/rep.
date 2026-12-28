@@ -1,52 +1,85 @@
-# rep. — Afterhours iOS starter
+<p align="center">
+  <img src="Rep/Assets.xcassets/AppIcon.appiconset/Icon-1024.png" width="128" alt="rep. app icon">
+</p>
 
-Native SwiftUI starter for the offline-first fitness app. Includes adaptive Afterhours theme, Today, Gym Mode, an exercise library, and local SwiftData set logging. **Not yet compiled or tested in Xcode**; validate on your Mac.
+<h1 align="center">rep.</h1>
 
-## Generate and run on a Mac
+<p align="center">
+  <b>Pick your time. Press start. Lift.</b><br>
+  A video-guided workout app for iPhone that works entirely offline.
+</p>
 
-1. Install Xcode from Apple and open it once.
-2. Install XcodeGen (`brew install xcodegen`). It is a free project generator, not an app runtime dependency.
-3. From this repository folder, run:
+<p align="center">
+  <img src="https://img.shields.io/badge/iOS-17%2B-202228" alt="iOS 17 or later">
+  <img src="https://img.shields.io/badge/SwiftUI-7A9A3C" alt="SwiftUI">
+  <img src="https://img.shields.io/badge/SwiftData-7A9A3C" alt="SwiftData">
+  <img src="https://img.shields.io/badge/dependencies-0-202228" alt="No third-party dependencies">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/demo.gif" width="30%" alt="Demo: changing the workout length, starting the session and moving from warm-up to strength">
+  <img src="docs/screenshots/exercise.png" width="30%" alt="Chest Press guide with video and setup steps">
+  <img src="docs/screenshots/plan.png" width="30%" alt="Weekly plan with home and rest days">
+</p>
+
+Tell rep. how long you have, from 30 to 90 minutes, and it builds a complete session: warm-up, strength work and cool-down. Every movement comes with a video, and every set is saved as you log it. There is no account to create, and your training data stays on your phone.
+
+## What it does
+
+**Fits the time you have.** Choose from 7 gym and home workouts. Each one adapts to 30, 45, 60, 75 or 90 minutes by changing the number of exercises and sets.
+
+**Shows you how.** All 39 exercises include a looping video, setup steps, movement cues and the muscles worked. Videos play silently, so your music keeps going.
+
+**Tells you what to aim for.** Your last result is filled in for you, with a target for the next one: one more rep, or 5 lb more once you reach the top of the rep range.
+
+**Adapts mid-workout.** Machine taken? Swap in an alternative that suits where you're training. Rest timers are built in.
+
+**Picks up where you left off.** Close the app partway through and resume at the same exercise, with your sets intact.
+
+**Plans your week.** Start from a preset with one to four gym days, then set any day to Gym, Home or Rest.
+
+## Under the hood
+
+rep. is written in Swift using only Apple frameworks.
+
+| Part | How it works |
+| --- | --- |
+| **Plan builder** | Turns a workout, a duration and the available equipment into an ordered session. It is separate from the UI, so it can be tested directly. |
+| **Sessions** | Each workout stores its own copy of the plan in SwiftData. Swapping an exercise changes that session and leaves the original workout untouched. |
+| **Set logging** | Every edit is written to SwiftData immediately, which is what makes resuming reliable. |
+| **Weekly plan** | Stored as a small Codable value in UserDefaults. |
+| **Video** | Clips ship inside the app and loop with AVFoundation, so there is nothing to stream or download. |
+| **Design** | One shared theme and set of components, with light, dark and system appearance. |
+
+The unit tests build every workout at every duration (35 combinations) and check that each has a warm-up, strength work and a cool-down. They also check that every exercise has its video, and that exercises needing a door anchor stay out of home workouts until you turn them on.
+
+```text
+Rep/
+├── Models/   Exercises, workouts, plan builder, sessions and logged sets
+├── Views/    Today, Workout, Exercises and Plan
+├── Design/   Colours and shared components
+└── Media/    Video player and exercise clips
+RepTests/     Unit tests
+```
+
+## Run it
+
+You need a Mac with Xcode.
 
 ```bash
-xcodegen generate
+git clone https://github.com/Sankeerth10/rep.
+cd rep.
 open Rep.xcodeproj
 ```
 
-4. In Xcode, select the **Rep** target → Signing & Capabilities → select your personal development team and change the sample bundle identifier (`com.example.rep`) if required.
-5. Pick an iPhone simulator and run (`Cmd+R`). Minimum target: iOS 17.
+Choose an iPhone simulator running iOS 17 or later and press `Cmd+R`. To install it on your own iPhone, select your team and a unique bundle identifier under **Signing & Capabilities**.
 
-## Design tokens
+The project file is generated from `project.yml`. If you add or move files, run `xcodegen generate` ([XcodeGen](https://github.com/yonaskolb/XcodeGen)).
 
-- Dark canvas `#17191E`; dark surface `#292C33`
-- Light canvas `#F6F6F1`; light surface `#FFFFFF`
-- Hero accent `#D9FF79` (dark); accessible toned accent `#7A9A3C` (light)
-- Foreground ink `#202228`; adaptive native type styles
-- Rounded cards 22 pt; primary buttons 15 pt
+## Credits
 
-## Important boundaries
+Exercise videos are from [Free Exercise DB with Videos](https://github.com/buzops9/exercisedb), used under the [MIT License](Rep/Media/LICENSE-free-exercise-db-with-videos.txt).
 
-- The seven-day strip and Full Body A are **illustrative**, not a completed scheduling engine.
-- The starter includes 6 seed exercises, not 40.
-- To show an animation, add a licensed MP4 to the `Rep` source folder with the exact filename referenced by `Exercise.mediaName`; XcodeGen will copy resources from this source tree. The app deliberately shows a placeholder when media is absent.
-- The guidance is generic and does **not** claim to document a particular GoodLife machine model.
-- Sets use **kg** in this starter. The planned kg/lb preference and richer exercise completion are not implemented yet.
-- Tapping Start creates a new in-memory session ID; completed sets persist locally. Session resume, backups, adjustable scheduling, substitutions, nutrition and data migration remain future work.
-- No GitHub repository or local laptop folder has been accessed or modified automatically.
+---
 
-## Privacy / infrastructure
-
-No external network calls, cloud account, analytics SDK, AI API, or recurring infrastructure cost. SwiftData persists logs on-device; removing the app may remove the stored data. Add export before relying on it as a permanent training diary.
-
-## V2 update (October 2026)
-
-- Today: interactive Monday–Sunday selector; set each weekday as Gym, Home or Rest; select a workout template. Saved locally with UserDefaults.
-- Exercises: searchable library grouped by major muscles with Gym/Home equipment filters and detail screens.
-- Workout launch: uses the selected template for Gym Mode; completed sets remain in SwiftData.
-- Exercise detail: setup, movement, muscles, offline video placeholder.
-
-**Media:** No third-party MP4s are bundled because redistribution licences have not been verified. If licensed assets are acquired, place matching `*.mp4` files in `Rep/Media` (for example `chest_press.mp4`), regenerate the project, and verify playback. Existing `ExerciseLoopPlayer` intentionally shows a placeholder otherwise.
-
-**Limitations:** This V2 patch is based on the original starter ZIP, not a live checkout of your GitHub repo. It has not been built using macOS Xcode in this environment. Day assignments are recurring weekly templates rather than historical date-specific schedules; workout session UUIDs currently reset when tapping Start. Full 40-exercise coverage, workout resumption, proper migration and production-level session history are subsequent milestones.
-
-**Install to existing repo:** From your cloned repository root (where `project.yml` is located), copy the ZIP contents over matching files, then run `xcodegen generate` and build with Xcode. Review changes with `git diff` before committing.
+<p align="center">Designed and built by <a href="https://github.com/Sankeerth10">Sai Sankeeth Koduri</a>.</p>
